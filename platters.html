@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Party Platters · MK Sushi Bar</title>
+<meta name="claude:search" content="The party platters page of a premium sushi restaurant website. A sushi tray turns as you scroll or drag it, beside a price list, followed by platter cards with prices, a three-step ordering guide and an orbit of plates. Like a luxury catering page.">
+<meta name="description" content="MK Sushi Bar party platters, sushi sets, sushi boats and sushi cakes for birthdays, offices and celebrations in Taytay and Antipolo.">
+<meta name="theme-color" content="#0a0908">
+<meta property="og:title" content="Party Platters · MK Sushi Bar"><meta property="og:description" content="MK Sushi Bar party platters, sushi sets, sushi boats and sushi cakes for birthdays, offices and celebrations in Taytay and Antipolo."><meta property="og:image" content="assets/img/scenes/salmon.webp">
+<link rel="icon" href="assets/img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Shippori+Mincho:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+<div class="grain" aria-hidden="true"></div>
+<div class="intro" aria-hidden="true"><img src="assets/img/logo-wordmark.webp" alt="" width="900" height="297"><i></i></div>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="MK Sushi Bar home"><img src="assets/img/logo-nav.webp" alt="MK Sushi Bar, Asian Fusion Cuisine" width="440" height="145"></a>
+  <nav class="links" id="links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="platters.html" aria-current="page">Platters</a><a href="story.html">Our Story</a><a href="visit.html">Visit</a><span class="m-only">Taytay · Antipolo<br>0906 646 6541</span></nav>
+  <a class="btn red sm nav-cta" href="visit.html#order"><span>Order now</span><i class="ar" aria-hidden="true">→</i></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+</header>
+<section class="phero" style="--pos:55% 50%;--mpos:50% 40%">
+  <img class="bgimg" src="assets/img/scenes/party.webp" alt="" fetchpriority="high">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a><span>/</span><span>Platters</span></div>
+    <div class="k">パーティー · For the barkada</div>
+    <h1 class="s h1">Party trays, <em>made to impress.</em></h1>
+    <p class="lead">From a 12-piece set for two to a 72-piece deluxe spread, built for birthdays, offices and every celebration in between.</p>
+    <div class="btns"><a class="btn red" href="visit.html#order"><span>Reserve a platter</span><i class="ar" aria-hidden="true">→</i></a><a class="btn" href="#sets"><span>See prices</span><i class="ar" aria-hidden="true">→</i></a></div>
+  </div>
+</section>
+<main>
+<section class="tray" id="tray" aria-label="Turn the tray">
+  <div class="tray-pin">
+    <div class="tray-stage" id="trayStage">
+      <canvas class="seq-canvas" id="trayCanvas" aria-label="Party platter. Drag to turn it."></canvas>
+      <div class="seq-load" id="trayLoad"><span></span></div>
+      <div class="drag-hint" id="dragHint"><span>⟲</span> Drag to turn</div>
+    </div>
+    <div class="tray-copy">
+      <div class="k">The spread</div>
+      <h2 class="s h2">Every angle, <em>loaded.</em></h2>
+      <p class="lead">Scroll or drag to turn the tray. Rolls, nigiri and sashimi, arranged to be the centre of the table.</p>
+      <ul class="tray-list" id="trayList" style="list-style:none;padding:0;margin:26px 0 30px;max-width:460px"></ul>
+      <a class="btn red" href="visit.html#order"><span>Reserve a platter</span><i class="ar" aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sets">
+  <div class="wrap">
+    <div data-reveal><div class="k">盛り合わせ · Sets & platters</div><h2 class="s h2">Sushi sets <em>& platters.</em></h2></div>
+    <div class="plist" id="setsGrid"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div data-reveal><div class="k">Celebrations</div><h2 class="s h2">Party <em>platters.</em></h2><p class="lead">Perfect for sharing. Order a day ahead for the big ones.</p></div>
+    <div class="plist" id="partyGrid"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div data-reveal><div class="k">How to order</div><h2 class="s h2">Three steps <em>to the table.</em></h2></div>
+    <div class="steps">
+      <div class="step" data-reveal="1"><b>01</b><h3>Choose your tray</h3><p>Pick a set, platter or sushi cake above, or ask us to mix your favourites.</p></div>
+      <div class="step" data-reveal="2"><b>02</b><h3>Call or message</h3><p>Call 0906 646 6541 or message @mksushibar with your date, time and branch.</p></div>
+      <div class="step" data-reveal="3"><b>03</b><h3>Pick up or deliver</h3><p>Collect from Taytay or Antipolo, or have it delivered through GrabFood or foodpanda.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="orbit" aria-label="Six signatures">
+  <div class="ring" id="ring"></div>
+  <div class="mid" data-reveal><div class="k c">Omakase spirit</div><h2 class="s h2">Six dishes.<br><em>One extraordinary</em> experience.</h2><p>Mix signatures into any tray. Ask our team what's freshest today.</p></div>
+</section>
+
+<section class="cta">
+  <img src="assets/img/scenes/golden.webp" alt="" loading="lazy">
+  <div data-reveal><div class="k c">Planning a party?</div><h2 class="s">Let us <em>bring the platter.</em></h2><p>Tell us your date and headcount and we'll suggest the right trays.</p>
+  <div class="btns"><a class="btn red" href="tel:+639066466541"><span>Call 0906 646 6541</span><i class="ar" aria-hidden="true">→</i></a><a class="btn" href="https://www.instagram.com/mksushibar/" target="_blank" rel="noopener"><span>Message us</span><i class="ar" aria-hidden="true">→</i></a></div></div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-top">
+    <div><img class="foot-logo" src="assets/img/logo-wordmark.webp" alt="MK Sushi Bar, Asian Fusion Cuisine" width="900" height="297" loading="lazy"><p>Sushi, sashimi, aburi and Asian fusion favourites, made fresh in Rizal.</p><a class="btn red sm" href="visit.html#order"><span>Order now</span><i class="ar" aria-hidden="true">→</i></a></div>
+    <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="platters.html">Party platters</a></li><li><a href="story.html">Our story</a></li><li><a href="visit.html">Visit</a></li></ul></div>
+    <div><h4>Branches</h4><ul><li><a href="visit.html#branches">Taytay, Rizal</a></li><li><a href="visit.html#branches">Antipolo, Rizal</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+639066466541">0906 646 6541</a></li><li><a href="https://www.instagram.com/mksushibar/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/search/top?q=MK%20Sushi%20Bar" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  </div>
+  <h2 class="big s">Good food.<br><em>Great moments.</em></h2>
+  <div class="row"><span>© <span data-year>2026</span> MK Sushi Bar · Asian Fusion Cuisine</span><span class="jp">いただきます</span></div>
+</footer>
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a href="menu.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h6"/></svg>Menu</a>
+  <a href="tel:+639066466541"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a class="go" href="visit.html#order"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Order now</a>
+</nav>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Menu board" aria-hidden="true">
+  <img src="" alt="">
+  <button class="icon-btn x" aria-label="Close">✕</button><button class="icon-btn lp" aria-label="Previous">←</button><button class="icon-btn ln" aria-label="Next">→</button>
+  <div class="cap2"></div>
+</div>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/menu-data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/platters.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MK Sushi Bar · Asian Fusion Cuisine in Taytay & Antipolo</title>
+<meta name="claude:search" content="The homepage of a premium, cinematic sushi restaurant website. Visitors swipe through signature platters on colour-lit stages with floating ingredients, scroll to explode a sashimi platter frame by frame, slide through a collection, watch an aburi torch film and jump to the menu, platters and branches. Like a luxury food brand or Apple-style scroll-driven product page.">
+<meta name="description" content="MK Sushi Bar serves sushi, sashimi, aburi, party platters, ramen and Asian fusion favourites in Taytay and Antipolo, Rizal.">
+<meta name="theme-color" content="#0a0908">
+<meta property="og:title" content="MK Sushi Bar · Asian Fusion Cuisine in Taytay & Antipolo"><meta property="og:description" content="MK Sushi Bar serves sushi, sashimi, aburi, party platters, ramen and Asian fusion favourites in Taytay and Antipolo, Rizal."><meta property="og:image" content="assets/img/scenes/salmon.webp">
+<link rel="icon" href="assets/img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Shippori+Mincho:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+<div class="grain" aria-hidden="true"></div>
+<div class="intro" aria-hidden="true"><img src="assets/img/logo-wordmark.webp" alt="" width="900" height="297"><i></i></div>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="MK Sushi Bar home"><img src="assets/img/logo-nav.webp" alt="MK Sushi Bar, Asian Fusion Cuisine" width="440" height="145"></a>
+  <nav class="links" id="links" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="platters.html">Platters</a><a href="story.html">Our Story</a><a href="visit.html">Visit</a><span class="m-only">Taytay · Antipolo<br>0906 646 6541</span></nav>
+  <a class="btn red sm nav-cta" href="visit.html#order"><span>Order now</span><i class="ar" aria-hidden="true">→</i></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+</header>
+<main>
+<section class="hero" id="top" data-k="salmon" aria-roledescription="carousel" aria-label="Signature dishes">
+  <div class="beam"></div><div class="sun"></div>
+  <div class="word d" id="word" aria-hidden="true"></div>
+  <div class="jpn jp" id="jpn" aria-hidden="true"></div>
+  <div class="stage3d" id="stage3d"><img class="plate" id="plate" src="assets/img/plates/plate-salmon.webp" alt="MK Sushi Bar signature platter" width="1300" height="728" fetchpriority="high"></div>
+  <div id="ings"></div>
+  <div class="copy" id="copy">
+    <div class="k fade" id="kick"></div>
+    <h1 class="s fade" id="head"></h1>
+    <p class="fade" id="desc"></p>
+    <a class="btn" href="menu.html"><span>View the menu</span><i class="ar" aria-hidden="true">→</i></a>
+  </div>
+  <div class="ctrl">
+    <div class="count"><b id="num">01</b><span class="bar"><i id="bar"></i></span><span>06</span></div>
+    <div class="arrows"><button class="icon-btn" id="prev" aria-label="Previous dish">←</button><button class="icon-btn" id="next" aria-label="Next dish">→</button></div>
+    <div class="swipe" aria-hidden="true">Swipe ⟷</div>
+  </div>
+  <div class="names" id="names" role="tablist"></div>
+</section>
+
+<section class="seq" id="story" aria-label="The sashimi rose, deconstructed">
+  <div class="seq-pin">
+    <canvas class="seq-canvas" id="explodeCanvas" aria-hidden="true"></canvas>
+    <div class="seq-load" id="explodeLoad"><span></span></div>
+    <div class="cap" data-from="0" data-to=".28"><div class="k">The signature</div><h2 class="s">Look <em>closer.</em></h2><p>Our sashimi rose, built by hand, piece by piece.</p></div>
+    <div class="cap" data-from=".34" data-to=".64"><div class="k">Cut to order</div><h2 class="s">Every slice,<br><em>cut fresh.</em></h2><p>Salmon folded into a rose. Tuna finished with gold leaf.</p></div>
+    <div class="cap" data-from=".7" data-to="1.01"><div class="k">The craft</div><h2 class="s">Every piece<br><em>has its place.</em></h2><a class="btn" href="menu.html"><span>Explore the menu</span><i class="ar" aria-hidden="true">→</i></a></div>
+    <div class="seq-meter"><i id="explodeMeter"></i></div>
+  </div>
+</section>
+
+<section class="col" id="collection" aria-label="Signature collection">
+  <div class="pin">
+    <div class="label"><div class="k">The collection</div><h2 class="s">Six <em>signatures</em></h2></div>
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<section class="aburi" aria-label="Aburi">
+  <video class="aburi-vid" data-autoplay src="assets/video/aburi-torch.mp4" poster="assets/video/aburi-poster.jpg" muted loop playsinline preload="metadata"></video>
+  <div class="aburi-shade"></div>
+  <div class="aburi-in">
+    <div class="aburi-head" data-reveal>
+      <div class="k">炙り · Aburi</div>
+      <h2 class="s">Fire,<br><em>finished.</em></h2>
+      <p>Every aburi roll meets the torch right before it reaches you. The topping caramelises, the crust crackles, and the smoke does the rest.</p>
+      <a class="btn" href="menu.html#cat-aburi"><span>All aburi</span><i class="ar" aria-hidden="true">→</i></a>
+    </div>
+    <ul class="aburi-list glass" id="aburiList" data-reveal="2"></ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div data-reveal><div class="k">Explore MK</div><h2 class="s h2">Pick your <em>next bite.</em></h2></div>
+    <div class="doors">
+      <a class="door" href="menu.html" data-reveal="1"><img src="assets/img/scenes/crimson.webp" alt="" loading="lazy"><span class="ar">→</span><span class="jp">お品書き</span><h3>The menu</h3><p>Every roll, bowl and board, with prices.</p></a>
+      <a class="door" href="platters.html" data-reveal="2"><img src="assets/img/scenes/party.webp" alt="" loading="lazy"><span class="ar">→</span><span class="jp">パーティー</span><h3>Party platters</h3><p>Trays, boats and sushi cakes for the barkada.</p></a>
+      <a class="door" href="visit.html" data-reveal="3"><img src="assets/img/interior.webp" alt="" loading="lazy"><span class="ar">→</span><span class="jp">店舗</span><h3>Visit us</h3><p>Taytay and Antipolo. Dine in, take out or deliver.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" data-strip style="padding-inline:0;padding-top:0">
+  <div class="wrap strip-head" style="padding:0 var(--pad)" data-reveal>
+    <div><div class="k">From our kitchen</div><h2 class="s h2">Real trays. <em>Real tables.</em></h2><p class="lead">Every photo here is an actual MK order, sent to a party, an office or a family dinner.</p></div>
+    <div class="arr"><button class="icon-btn" data-prev aria-label="Previous photos">←</button><button class="icon-btn" data-next aria-label="Next photos">→</button></div>
+  </div>
+  <div class="strip">
+    <figure><div class="ph"><img src="assets/img/kitchen/k1.webp" alt="Party spread from MK Sushi Bar" loading="lazy"></div><figcaption>Party spreads<span>Catering</span></figcaption></figure>
+    <figure><div class="ph"><img src="assets/img/kitchen/k2.webp" alt="Five-tray celebration" loading="lazy"></div><figcaption>Five-tray celebration<span>Platters</span></figcaption></figure>
+    <figure><div class="ph"><img src="assets/img/kitchen/k3.webp" alt="Holiday sushi box" loading="lazy"></div><figcaption>Holiday box<span>Take-out</span></figcaption></figure>
+    <figure><div class="ph"><img src="assets/img/kitchen/k4.webp" alt="Sushi boat" loading="lazy"></div><figcaption>The sushi boat<span>Platters</span></figcaption></figure>
+    <figure><div class="ph"><img src="assets/img/kitchen/k5.webp" alt="Katsudon" loading="lazy"></div><figcaption>Katsudon<span>Rice bowls</span></figcaption></figure>
+    <figure><div class="ph"><img src="assets/img/kitchen/k6.webp" alt="Ramen and rolls to go" loading="lazy"></div><figcaption>Ramen and rolls<span>Take-out</span></figcaption></figure>
+    <figure><div class="ph"><img src="assets/img/kitchen/k7.webp" alt="Kimchi rice and tonkotsu ramen" loading="lazy"></div><figcaption>Kimchi rice and ramen<span>Dine-in</span></figcaption></figure>
+    <figure><div class="ph"><img src="assets/img/kitchen/k8.webp" alt="Chicken rice and yakisoba" loading="lazy"></div><figcaption>Chicken rice and yakisoba<span>Take-out</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="assets/img/scenes/midnight.webp" alt="" loading="lazy">
+  <div data-reveal><div class="k c">Tonight</div><h2 class="s">Hungry? <em>Let's get you sushi.</em></h2><p>Dine in at Taytay or Antipolo, or have it delivered to your door.</p>
+  <div class="btns"><a class="btn red" href="visit.html#order"><span>Order now</span><i class="ar" aria-hidden="true">→</i></a><a class="btn" href="menu.html"><span>See the menu</span><i class="ar" aria-hidden="true">→</i></a></div></div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-top">
+    <div><img class="foot-logo" src="assets/img/logo-wordmark.webp" alt="MK Sushi Bar, Asian Fusion Cuisine" width="900" height="297" loading="lazy"><p>Sushi, sashimi, aburi and Asian fusion favourites, made fresh in Rizal.</p><a class="btn red sm" href="visit.html#order"><span>Order now</span><i class="ar" aria-hidden="true">→</i></a></div>
+    <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="platters.html">Party platters</a></li><li><a href="story.html">Our story</a></li><li><a href="visit.html">Visit</a></li></ul></div>
+    <div><h4>Branches</h4><ul><li><a href="visit.html#branches">Taytay, Rizal</a></li><li><a href="visit.html#branches">Antipolo, Rizal</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+639066466541">0906 646 6541</a></li><li><a href="https://www.instagram.com/mksushibar/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/search/top?q=MK%20Sushi%20Bar" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  </div>
+  <h2 class="big s">Good food.<br><em>Great moments.</em></h2>
+  <div class="row"><span>© <span data-year>2026</span> MK Sushi Bar · Asian Fusion Cuisine</span><span class="jp">いただきます</span></div>
+</footer>
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a href="menu.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h6"/></svg>Menu</a>
+  <a href="tel:+639066466541"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a class="go" href="visit.html#order"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Order now</a>
+</nav>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Menu board" aria-hidden="true">
+  <img src="" alt="">
+  <button class="icon-btn x" aria-label="Close">✕</button><button class="icon-btn lp" aria-label="Previous">←</button><button class="icon-btn ln" aria-label="Next">→</button>
+  <div class="cap2"></div>
+</div>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/menu-data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
